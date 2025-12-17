@@ -1,5 +1,5 @@
-# micro-services
-Microservice Setup
+# kong-envoy-setup
+Kong and Envoy Setup
 
 - Kong API Gateway (North - South)
 - Envoy (East - West)
